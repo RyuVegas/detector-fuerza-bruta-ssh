@@ -1,0 +1,7 @@
+Nov 30 18:10:02 servidor-web sshd[1420]: Failed password for invalid user admin from 198.51.100.24 port 51422 ssh2
+Nov 30 18:10:05 servidor-web sshd[1420]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.24
+Nov 30 18:12:18 servidor-web sshd[1488]: Accepted publickey for deployer from 203.0.113.10 port 49810 ssh2: ED25519 SHA256:x9kL2pQ8rT5vW1zY4bN7mJ3cF6hG0dS9aE2wR5tY8uI
+Nov 30 18:12:18 servidor-web sshd[1488]: pam_unix(sshd:session): session opened for user deployer(uid=1001) by (uid=0)
+Nov 30 18:13:40 servidor-web sudo: deployer : TTY=pts/0 ; PWD=/home/deployer ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Nov 30 18:13:40 servidor-web sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deployer(uid=1001)
+Nov 30 18:13:41 servidor-web sudo: pam_unix(sudo:session): session closed for user root(uid=0)
